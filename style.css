@@ -1,0 +1,676 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0b0b0b;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:15px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,.75);
+    backdrop-filter:blur(15px);
+    z-index:1000;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:60px;
+}
+
+.logo h2{
+    color:#f1f0ec;
+    font-size:22px;
+}
+
+.logo p{
+    color:#ccc;
+    font-size:13px;
+}
+
+.hamburger{
+    font-size:28px;
+    color:white;
+    cursor:pointer;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar{
+    position:fixed;
+    top:0;
+    right:-260px;
+    width:260px;
+    height:100vh;
+    background:#111;
+    padding-top:90px;
+    transition:.4s;
+    z-index:999;
+}
+
+.sidebar.active{
+    right:0;
+}
+
+.sidebar a{
+    display:block;
+    padding:18px 25px;
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.sidebar a:hover{
+    background:#d4af37;
+    color:black;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,.6),
+    rgba(0,0,0,.85)),
+    url("hero.jpg");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.overlay{
+    animation:fadeUp 1s ease;
+}
+
+.hero h1{
+    font-size:clamp(42px,8vw,90px);
+    color:#fefdfc;
+    text-transform:uppercase;
+
+    text-shadow:
+    0 0 10px rgb(255, 255, 253),
+    0 0 25px rgba(212,175,55,.5);
+
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:clamp(16px,3vw,28px);
+    line-height:1.6;
+}
+
+.hero p span{
+    display:block;
+    margin-top:10px;
+    color:#ddd;
+    letter-spacing:2px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 40px;
+
+    background:linear-gradient(
+    135deg,
+    #009246,
+    #00c96b);
+
+    color:white;
+    text-decoration:none;
+
+    border-radius:50px;
+
+    transition:.3s;
+
+    box-shadow:
+    0 0 20px rgba(0,201,107,.4);
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+/* =========================
+   SECTION
+========================= */
+
+section{
+    max-width:1400px;
+    margin:auto;
+    padding:90px 5%;
+}
+
+section h2{
+    text-align:center;
+    color:#d4af37;
+    margin-bottom:40px;
+    font-size:38px;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-image{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.about-image img{
+    width:100%;
+    max-width:1000px;
+    border-radius:25px;
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.3);
+}
+
+.about-content{
+    max-width:1000px;
+    margin:auto;
+    line-height:1.9;
+    color:#ddd;
+    text-align:justify;
+}
+
+.about-content strong{
+    color:#d4af37;
+}
+
+/* =========================
+   BRANDS
+========================= */
+
+.brands{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    margin-top:40px;
+}
+
+.brand-card{
+    background:#151515;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    transition:.3s;
+}
+
+.brand-card:hover{
+    transform:translateY(-8px);
+    box-shadow:
+    0 10px 25px rgba(212,175,55,.25);
+}
+
+.brand-card h3{
+    color:#d4af37;
+}
+
+/* =========================
+   KATALOG
+========================= */
+
+.catalog-grid{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(350px,1fr));
+    gap:30px;
+}
+.catalog-info{
+
+    text-align:center;
+
+    color:#dcdcdc;
+
+    margin-bottom:40px;
+
+    font-size:16px;
+}
+
+.motor-card{
+    background:white;
+    color:#222;
+    border-radius:25px;
+    overflow:hidden;
+    padding:20px;
+    position:relative;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.15);
+}
+
+.slider{
+    width:100%;
+    height:280px;
+    overflow:hidden;
+}
+
+.slides{
+    display:flex;
+    transition:.5s ease;
+}
+
+.slides img{
+    min-width:100%;
+    height:280px;
+    object-fit:contain;
+}
+
+.motor-info{
+    text-align:center;
+    padding-top:15px;
+}
+
+.motor-info h3{
+    font-size:22px;
+}
+
+.motor-info p{
+    color:#666;
+}
+
+.motor-info h4{
+    color:#009246;
+    margin-top:10px;
+    font-size:28px;
+}
+
+/* =========================
+   BUTTON SLIDER
+========================= */
+
+.prev,
+.next{
+    position:absolute;
+    top:35%;
+    transform:translateY(-50%);
+
+    width:42px;
+    height:42px;
+
+    border:none;
+    border-radius:50%;
+
+    background:white;
+    color:#1e40ff;
+
+    cursor:pointer;
+
+    box-shadow:
+    0 4px 15px rgba(0,0,0,.2);
+}
+
+.prev{
+    left:10px;
+}
+
+.next{
+    right:10px;
+}
+
+/* =========================
+   SOSIAL MEDIA
+========================= */
+
+.social{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.social-btn{
+    width:65px;
+    height:65px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:50%;
+
+    background:#151515;
+    color:white;
+
+    text-decoration:none;
+    font-size:28px;
+
+    transition:.3s;
+}
+
+.social-btn:hover{
+    background:#d4af37;
+    color:black;
+    transform:translateY(-5px);
+}
+
+/* =========================
+   LOKASI
+========================= */
+
+.location-card{
+    max-width:700px;
+    margin:auto;
+    text-align:center;
+    background:#151515;
+    padding:35px;
+    border-radius:20px;
+}
+
+.location-card i{
+    font-size:50px;
+    color:#d4af37;
+}
+
+.map-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:15px 35px;
+    background:#009246;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+}
+
+.map-btn:hover{
+    background:#00b85c;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    header{
+        padding:15px 20px;
+    }
+
+    .logo img{
+        width:45px;
+    }
+
+    .logo h2{
+        font-size:14px;
+    }
+
+    .logo p{
+        font-size:11px;
+    }
+
+    section{
+        padding:70px 20px;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .catalog-grid{
+        grid-template-columns:1fr;
+    }
+
+    .slider{
+        height:220px;
+    }
+
+    .slides img{
+        height:220px;
+    }
+
+    .motor-info h3{
+        font-size:18px;
+    }
+
+    .motor-info h4{
+        font-size:22px;
+    }
+
+    .social-btn{
+        width:55px;
+        height:55px;
+        font-size:22px;
+    }
+
+    .about-content{
+        text-align:left;
+        font-size:15px;
+    }
+}
+/* =========================
+   BUTTON SLIDER
+========================= */
+
+.prev,
+.next{
+    position:absolute;
+    top:35%;
+    transform:translateY(-50%);
+
+    width:42px;
+    height:42px;
+
+    border:none;
+    border-radius:50%;
+
+    background:white;
+    color:#1e40ff;
+
+    cursor:pointer;
+
+    box-shadow:
+    0 4px 15px rgba(0,0,0,.2);
+}
+
+.prev{
+    left:10px;
+}
+
+.next{
+    right:10px;
+}
+
+/* =========================
+   SOSIAL MEDIA
+========================= */
+
+.social{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.social-btn{
+    width:65px;
+    height:65px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:50%;
+
+    background:#151515;
+    color:white;
+
+    text-decoration:none;
+    font-size:28px;
+
+    transition:.3s;
+}
+
+.social-btn:hover{
+    background:#d4af37;
+    color:black;
+    transform:translateY(-5px);
+}
+
+/* =========================
+   LOKASI
+========================= */
+
+.location-card{
+    max-width:700px;
+    margin:auto;
+    text-align:center;
+    background:#151515;
+    padding:35px;
+    border-radius:20px;
+}
+
+.location-card i{
+    font-size:50px;
+    color:#d4af37;
+}
+
+.map-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:15px 35px;
+    background:#009246;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+}
+
+.map-btn:hover{
+    background:#00b85c;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    header{
+        padding:15px 20px;
+    }
+
+    .logo img{
+        width:45px;
+    }
+
+    .logo h2{
+        font-size:14px;
+    }
+
+    .logo p{
+        font-size:11px;
+    }
+
+    section{
+        padding:70px 20px;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .catalog-grid{
+        grid-template-columns:1fr;
+    }
+
+    .slider{
+        height:220px;
+    }
+
+    .slides img{
+        height:220px;
+    }
+
+    .motor-info h3{
+        font-size:18px;
+    }
+
+    .motor-info h4{
+        font-size:22px;
+    }
+
+    .social-btn{
+        width:55px;
+        height:55px;
+        font-size:22px;
+    }
+
+    .about-content{
+        text-align:left;
+        font-size:15px;
+    }
+}
